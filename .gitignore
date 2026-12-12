@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Build output
+frontend/build/
+frontend/.react-router/
+
+# Local database
+db.sqlite3
+
+# Editor and local deploy state
+.vscode/
+.idea/
+.netlify/state.json
